@@ -14,9 +14,7 @@
 6. [https://flutter.dev/docs/testing/build-modes](https://flutter.dev/docs/testing/build-modes)
   1. Go over in not too much detail
   2. (Build for android as &#39;flutter build apk&#39;  and enjoy) or (Build for iOS I don&#39;t know how it works)
-7. Create new project called flutter template and format it according to crash course guy
-  1. Initialize git first
-  2. Don&#39;t name your homepage file hello - make it homePage.dart or something
+7. Clone basic branch of this repo
 8. [https://flutter.dev/docs/cookbook/navigation/navigation-basics](https://flutter.dev/docs/cookbook/navigation/navigation-basics)
   1. Currently working on
   2. Make a copy of the template
