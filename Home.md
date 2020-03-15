@@ -4,6 +4,7 @@
 3. [https://flutter.dev/docs/development/ui/layout/tutorial](https://flutter.dev/docs/development/ui/layout/tutorial)
     1. Play with various parameters for look and feel (color, style etc.)
     2. Use the file from the junior dev course
+    3. Tip: <https://flutter.dev/docs/development/tools/formatting#using-trailing-commas>
 4. Cool tip: [https://pub.dev/packages/wakelock](https://pub.dev/packages/wakelock)
     1. Enable before AND after runApp in main
 5. [https://flutter.dev/docs/development/ui/interactive](https://flutter.dev/docs/development/ui/interactive)
