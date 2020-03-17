@@ -1,3 +1,11 @@
+# Heading
+
+This is my guide for this stuff.
+
+You should always try to mess around with this code and don't just stick to the order this is in.
+
+Also, DO NOT just copy paste this code unless I say that when describing a link. Try to understand what's going on in the tutorial to a certain extent. The level of understanding you need is that you should be able to replicate what they did with very barebones documentation. **You might finish your tutorial sooner but you won't know it for when you need to.**
+
 1. Fluttercrashcourse.com - junior dev course
      1. I **think** he starts talking about this in video 3 -  [https://flutter.dev/docs/development/tools/formatting](https://flutter.dev/docs/development/tools/formatting) - wasn&#39;t enabled by default for me
 2. (Optional) - overlaps with parts of the crash course [https://codelabs.developers.google.com/codelabs/from-java-to-dart](https://codelabs.developers.google.com/codelabs/from-java-to-dart)
@@ -16,6 +24,11 @@
     1. Go over in not too much detail
     2. (Build for android as &#39;flutter build apk&#39;  and enjoy) or (Build for iOS I don&#39;t know how it works)
 7. Clone basic branch of this repo
-8. [https://flutter.dev/docs/cookbook/navigation/navigation-basics](https://flutter.dev/docs/cookbook/navigation/navigation-basics)
-    1. Currently working on
-    2. Make a copy of the template
+8. [https://flutter.dev/docs/cookbook/navigation/navigation-basics](https://flutter.dev/docs/cookbook/navigation/navigation-basics) and <https://flutter.dev/docs/cookbook/navigation/named-routes>
+    1. You can do these in seperate docs if you want
+9. [passing arguments](https://flutter.dev/docs/cookbook/navigation/passing-data). Preferably do both approaches
+   1. I personally like the first approach a lot better because you don't know when arguments are needed in the second one.
+   2. (Optional) <https://flutter.dev/docs/cookbook/navigation/navigate-with-arguments>
+       1. just go over it once
+
+Nice, I'll keep adding stuff
