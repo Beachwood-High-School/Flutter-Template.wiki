@@ -30,5 +30,7 @@ Also, DO NOT just copy paste this code unless I say that when describing a link.
    1. I personally like the first approach a lot better because you don't know when arguments are needed in the second one.
    2. (Optional) <https://flutter.dev/docs/cookbook/navigation/navigate-with-arguments>
        1. just go over it once
+10. <https://flutter.dev/docs/cookbook/navigation/returning-data>
+    1. Step 2 - Some of you might be curious as to what the async and await do. These are easyway to execute code simultaneously (loosely speaking), and we'll go over these in a future tutorial.
 
 Nice, I'll keep adding stuff
