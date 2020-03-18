@@ -31,6 +31,17 @@ Also, DO NOT just copy paste this code unless I say that when describing a link.
    2. (Optional) <https://flutter.dev/docs/cookbook/navigation/navigate-with-arguments>
        1. just go over it once
 10. <https://flutter.dev/docs/cookbook/navigation/returning-data>
-    1. Step 2 - Some of you might be curious as to what the async and await do. These are easyway to execute code simultaneously (loosely speaking), and we'll go over these in a future tutorial.
+    1. Step 2 - Some of you might be curious as to what the async and await do. These are easy way to execute code simultaneously (loosely speaking), and we'll go over these in a future tutorial.
+
+
+### Future: 
+
+1. Do the [infinite list](https://codelabs.developers.google.com/codelabs/first-flutter-app-pt1) 
+   1. optionally do part 2
+   2. Now, you will be wondering why you are doing such a simple codelab now - this is why
+   3. Challenge: add a delay of 3 seconds to `_suggestions.appendwhateverstuff`
+   4. Challenge 2: Make it so that the delay doesn't stop the scrolling
+   5. Hint: use state to your advantage
+   6. Hint 2: Only click [this](https://stackoverflow.com/questions/49764905/how-to-assign-future-to-widget-in-flutter) if you absolutely have to.
 
 Nice, I'll keep adding stuff
