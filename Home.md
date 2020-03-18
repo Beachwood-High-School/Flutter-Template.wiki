@@ -57,5 +57,6 @@ Also, DO NOT just copy paste this code unless I say that when describing a link.
    4. Challenge 2: Make it so that the delay doesn't stop the scrolling
    5. Hint: use state to your advantage
    6. Hint 2: Only click [this](https://stackoverflow.com/questions/49764905/how-to-assign-future-to-widget-in-flutter) if you absolutely have to.
+2. Maybe [this](https://buildflutter.com/flutter-threading-isolates-future-async-and-await/) IDK not been here yet
 
 Nice, I'll keep adding stuff
