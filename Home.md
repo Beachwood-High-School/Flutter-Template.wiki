@@ -43,6 +43,7 @@ Also, DO NOT just copy paste this code unless I say that when describing a link.
        1. just go over it once
 5. <https://flutter.dev/docs/cookbook/navigation/returning-data>
     1. Step 2 - Some of you might be curious as to what the async and await do. These are easy way to execute code simultaneously (loosely speaking), and we'll go over these in a future tutorial.
+    2. <https://dart.dev/guides/language/language-tour#cascade-notation-> cool thing to know about
 
 ### Animations
 
